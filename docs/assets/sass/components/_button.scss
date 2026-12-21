@@ -1,0 +1,45 @@
+.button,
+.link,
+.icon {
+  display: inline-flex;
+  gap: 0.62rem;
+  align-items: center;
+  justify-content: center;
+}
+.button {
+  padding: 0.95rem 1.4rem;
+  min-height: 3.36rem;
+  border-radius: 0.42rem;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--red);
+  color: white;
+  line-height: 1.35;
+}
+.button:hover {
+  box-shadow: 0 5px 14px -6px #84142e99;
+  transform: translateY(-2px);
+}
+.button:active {
+  transform: none;
+}
+.link {
+  font-size: 1rem;
+  font-weight: 700;
+  gap: 0.5em;
+  text-decoration-thickness: 1px;
+}
+.link:hover {
+  text-decoration-thickness: 2px;
+}
+.link svg {
+  width: 1.1em;
+  height: 1.1em;
+}
+.link .down {
+  transform: rotate(90deg);
+}
+.link .up {
+  transform: rotate(-90deg);
+}

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 152" width="500" height="152">
+  <title>Toronto waterfront</title>
+  <defs>
+    <pattern id="windows" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path stroke="#d3ddda" stroke-width="1.15" d="M1 1v2"/>
+    </pattern>
+    <pattern id="floors" width="3" height="3" patternUnits="userSpaceOnUse">
+      <path stroke="#d3ddda" d="M0 .5h3"/>
+    </pattern>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#94aeb4"/><stop offset="1" stop-color="#506c83"/>
+    </linearGradient>
+    <g id="tower">
+      <path fill="#587489" d="M0 0h17v68H0z"/>
+      <path fill="#849da6" d="M0 0l-5 4v64h5z"/>
+      <path fill="url(#windows)" d="M1 1h16v67H1z"/>
+    </g>
+    <g id="flats">
+      <path fill="#526d82" d="M0 0h22v47H0zM4 0v-4h11v4"/>
+      <path fill="url(#floors)" d="M1 1h16v46H1z"/>
+    </g>
+    <path id="trees" d="M0 5Q1 0 5 3Q8-4 13 2Q16-1 19 3Q21-1 27 1Q33-5 37 3Q42 0 44 5V9H0Z"/>
+  </defs>
+  <circle fill="#f8f5ef" opacity=".84" cx="303" cy="62" r="39"/>
+  <g fill="none" stroke="#46617a" stroke-linecap="round">
+    <path d="M131 56q5-1 8 3q1-5 8-6m11-9q3-1 5 1q2-3 6-3m-4 18q4-1 6 2q1-4 6-5"/>
+    <path opacity=".4" d="M208 47h58m-74 4h42m158-17h39m-10-4h27M18 66h66m-46-4h14"/>
+  </g>
+  <!-- The western shore, looking north from the islands. -->
+  <path fill="#98b0b3" d="M0 80h14v-8h9v14h7v-4h24v9h9V75h19v13h16v-4h8v-7h14v10h15V69h11v9h13v5h8V67h16v7h25v6h13V65h23v11h7V59h13v18h12v-3h15V55h11v5h12V49h16v28h45V57h19v10h10V48h11V31h1v17h5v-3h8v16h11v-8h14v20h19V53h20v12h7v-7h10v60H0Z"/>
+  <use href="#tower" x="35" y="57"/>
+  <use href="#tower" x="86" y="70"/>
+  <use href="#tower" x="191" y="52"/>
+  <use href="#tower" x="277" y="64"/>
+  <use href="#tower" x="393" y="61"/>
+  <use href="#tower" x="440" y="40"/>
+  <use href="#tower" x="480" y="51"/>
+  <path fill="#39546e" d="M0 88h12v-2h10v18h43V86h10v7h25V81h15v16h8v-6h14v5h9V79h21v18h40V65h16v18h15v26h69V84h13V67h14v40h29V77h15V49h18v38h26V55h18v32h26v-6h13V66h31v52H0Z"/>
+  <path fill="url(#windows)" d="M148 81h17v20h-17zM209 68h11v25h-11zM369 51h16v45h-16zM414 57h13v39h-13zM470 68h30v39h-30z"/>
+  <!-- CN Tower -->
+  <g fill="#304b67">
+    <path d="M339 117q6-23 7-66h6q1 43 7 66zM346 41l1.5-14h3l1.5 14z"/>
+    <path fill="#b4c5c5" d="M344 116l4-64h1v64z"/>
+    <path d="M348 28V11h2v17zM347 28l-1-3h6l-1 3z"/>
+    <path stroke="#314d67" d="M349 12V3"/>
+    <path d="M346 53l-8-6v-6q11-4 22 0v6l-8 6z"/>
+    <path stroke="#d3ddda" d="M338 43h22m-22 3h22m-17 4h12"/>
+    <path stroke="#d80621" stroke-width="1.5" d="M349 5v4"/>
+  </g>
+  <use href="#flats" x="-6" y="77"/>
+  <use href="#flats" x="54" y="80"/>
+  <use href="#flats" x="116" y="86"/>
+  <use href="#flats" x="172" y="74"/>
+  <use href="#flats" x="225" y="80"/>
+  <use href="#flats" x="360" y="83"/>
+  <use href="#flats" x="389" y="75"/>
+  <use href="#flats" x="429" y="68"/>
+  <use href="#flats" x="461" y="80"/>
+  <g stroke="#46617a" stroke-width="1.2" fill="#c6d3d1">
+    <path d="M228 106c15-35 85-43 104 0v9H228z"/>
+    <path d="M234 105c24-30 71-38 98 1m-84-1c18-26 55-37 81-4m-69 4q30-47 64-10"/>
+    <path stroke-width="4" d="M226 107h108"/>
+  </g>
+  <path fill="#405973" d="M0 107h39v-7h24v4h24v6h36v-8h31v7h57v-6h11v8h133v-8h54v5h58v-8h33v21H0z"/>
+  <g fill="#273d5f">
+    <use href="#trees" x="-3" y="106"/><use href="#trees" x="68" y="107"/>
+    <use href="#trees" x="151" y="108"/><use href="#trees" x="189" y="106"/>
+    <use href="#trees" x="293" y="109"/><use href="#trees" x="330" y="107"/>
+    <use href="#trees" x="395" y="107"/><use href="#trees" x="455" y="105"/>
+    <path d="M0 113h500v7H0z"/>
+  </g>
+  <path fill="url(#water)" d="M0 119h500v33H0z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#374f69" opacity=".75" d="M-3 122h65m-29 4h63m15-4h52m17 4h31m9-4h52m18 2h86m7-2h73m10 4h38M1 131h28m28 11h48m79-10h76m140-3h70m-139-2h36m-25 4h13m-18 6h28m-23 4h12m-16 6h19"/>
+    <path stroke="#f8f5ef" opacity=".75" d="M8 125h16m40-4h25m-5 8h43m35-6h56m-19 5h11m15-3h39m-4-4h37m-29 7h52m-27 5h34m-49 4h39m-67 4h28m30 2h18m-50 4h26m70-21h22m-5-4h28m-18 13h43m-50 7h26m-265-9h36m-63 4h25m27 9h32M11 136h35m418 4h28"/>
+  </g>
+  <g transform="translate(103 134)">
+    <path fill="#273d5f" d="M-20-2h40l-7 5h-26Z"/>
+    <path stroke="#273d5f" d="M2-45v45"/>
+    <path fill="#f8f5ef" d="M0-43L-17-5H0zM4-33L16-5H4z"/>
+    <path fill="#d80621" d="M2-45l-10 3 10 2z"/>
+  </g>
+</svg>

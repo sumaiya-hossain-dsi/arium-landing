@@ -1,0 +1,39 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--page);
+}
+.mast {
+  height: var(--header);
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  gap: clamp(2.6rem, 6vw, 6rem);
+}
+.brand {
+  display: block;
+  background: #f8f5ef;
+  border-radius: 0.5rem;
+}
+.brand img {
+  display: block;
+  width: clamp(8.5rem, 12.4vw, 10.5rem);
+  height: auto;
+}
+nav {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: clamp(1.8rem, 3.1vw, 3.5rem);
+}
+nav a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.65rem 0;
+}
+nav a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}

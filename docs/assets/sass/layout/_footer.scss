@@ -1,0 +1,14 @@
+footer {
+  border-top: 1px solid var(--line);
+  padding-block: 2.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  font-size: 0.96rem;
+}
+footer span,
+footer strong {
+  display: block;
+}

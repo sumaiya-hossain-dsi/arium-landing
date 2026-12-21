@@ -1,0 +1,139 @@
+@font-face {
+  font-family: Lora;
+  src: url(../fonts/lora.woff) format("woff");
+  font-display: swap;
+}
+@font-face {
+  font-family: Lora;
+  src: url(../fonts/lora-italic.woff) format("woff");
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url(../fonts/dm-sans.woff) format("woff");
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url(../fonts/dm-sans-bold.woff) format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: only light;
+  --page: #f8f5ef;
+  --surface: #d3ddda;
+  --ink: #273d5f;
+  --body: #425873;
+  --red: #d80621;
+  --border: #65758a;
+  --line: #273d5f35;
+  --serif: Lora, Georgia, serif;
+  --space: clamp(3.25rem, 6vw, 6.5rem);
+  --gutter: clamp(1.3rem, 6.4vw, 7rem);
+  --header: clamp(5.3rem, 8.4vw, 7.6rem);
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+html {
+  scroll-padding-top: calc(var(--header) + 1rem);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  color: var(--body);
+  background: var(--page);
+  font:
+    400 1.05rem/1.62 "DM Sans",
+    Arial,
+    sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: -0.037em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+h2 {
+  font-size: clamp(2.1rem, 3.6vw, 3.4rem);
+}
+h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2.3rem);
+}
+h4,
+strong {
+  color: var(--ink);
+}
+a {
+  color: var(--ink);
+  text-underline-offset: 0.23em;
+}
+button {
+  font: inherit;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  padding: 0;
+  cursor: pointer;
+}
+svg {
+  width: 1.23em;
+  height: 1.23em;
+  flex: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.symbols {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+.skip {
+  position: fixed;
+  background: var(--page);
+  padding: 0.75rem 1rem;
+  top: -8rem;
+  left: 1rem;
+  z-index: 4;
+}
+.skip:focus {
+  top: 1rem;
+}
+.wrap {
+  width: min(75rem, 100% - 2 * var(--gutter));
+  margin-inline: auto;
+}
+.label {
+  font-size: 0.735rem;
+  letter-spacing: 0.16em;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
