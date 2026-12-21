@@ -1,102 +1,300 @@
-///
-/// Dimension by HTML5 UP
-/// html5up.net | @ajlkn
-/// Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-///
+.hero {
+  display: grid;
+  grid-template-columns: 1.48fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 6rem);
+  padding-block: clamp(3rem, 5.35vw, 5.3rem) var(--space);
+}
+.location {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  letter-spacing: 0.135em;
+}
+.location span {
+  height: 1px;
+  width: 1.9rem;
+  background: var(--border);
+  margin-inline: 0.32rem;
+}
+.location svg {
+  width: 1.48em;
+  height: 1.48em;
+}
+h1 {
+  font-size: clamp(2.5rem, 4.4vw, 3.85rem);
+  line-height: 1.15;
+  letter-spacing: -0.048em;
+  margin: 1.34rem 0 1.48rem;
+}
+h1 em {
+  display: block;
+}
+.lead {
+  max-width: 32em;
+  text-wrap: pretty;
+  font-size: clamp(1.075rem, 1.34vw, 1.23rem);
+  line-height: 1.58;
+}
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  gap: clamp(1.3rem, 2.3vw, 2rem);
+  flex-wrap: wrap;
+}
+.facts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 0 0.8em;
+  font-size: 0.91rem;
+  margin-top: 1.13rem;
+}
+.facts li {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+}
+.facts li + li::before {
+  content: "";
+  width: 0.25em;
+  height: 0.25em;
+  background: currentColor;
+  border-radius: 50%;
+}
+.founder {
+  padding: clamp(1.7rem, 2.8vw, 2.65rem) clamp(1.7rem, 3vw, 3rem) 0;
+  overflow: hidden;
+  background: var(--surface);
+  border-radius: 1rem;
+  position: relative;
+  isolation: isolate;
+  --pad: clamp(1.7rem, 3vw, 3rem);
+}
+.founder h2 {
+  font-size: clamp(1.6rem, 2.47vw, 2.26rem);
+  margin: 0.9rem 0 0.45rem;
+}
+.credential {
+  font-size: 0.9rem;
+  color: var(--ink);
+  font-weight: 700;
+  display: flex;
+  gap: 0.52em;
+  align-items: center;
+}
+.personal {
+  font: italic 400 clamp(1.11rem, 1.46vw, 1.36rem) / 1.47 var(--serif);
+  color: var(--ink);
+  margin: 1.36rem 0 1.24rem;
+  padding-top: 1.28rem;
+  border-top: 1px solid var(--line);
+  text-wrap: pretty;
+}
+.founder a {
+  position: relative;
+  z-index: 1;
+}
+.skyline {
+  display: block;
+  width: calc(100% + 2 * var(--pad));
+  height: auto;
+  margin: -1.5rem calc(-1 * var(--pad)) 0;
+  pointer-events: none;
+}
+.section {
+  padding-block: var(--space);
+  border-top: 1px solid var(--line);
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.87fr) minmax(0, 1.13fr);
+  gap: 2.15rem 9%;
+}
+.section-title h2 {
+  margin-top: 1rem;
+}
+.section-title h2 + p {
+  margin-top: 1.25rem;
+  max-width: 24em;
+}
+.services {
+  grid-template-areas: "title goals" "review goals";
+  align-items: start;
+  grid-template-rows: auto 1fr;
+}
+.services .section-title {
+  grid-area: title;
+}
+.goals {
+  grid-area: goals;
+  border-top: 1px solid var(--border);
+}
+details {
+  border-bottom: 1px solid var(--line);
+}
+summary {
+  list-style: none;
+  position: relative;
+  color: var(--ink);
+  font-size: clamp(1.12rem, 1.5vw, 1.36rem);
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+  padding: 1.5rem 3.1rem 1.5rem 0;
+  letter-spacing: -0.023em;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after,
+summary::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0.6rem;
+  width: 1.05rem;
+  height: 2px;
+  background: currentColor;
+}
+summary::after {
+  transform: rotate(90deg);
+}
+details[open] summary::after {
+  transform: rotate(0);
+}
+summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+details ul,
+details p {
+  padding: 0 2rem 1.6rem 0;
+}
+details ul {
+  padding-left: 1.15rem;
+}
+details li + li {
+  margin-top: 0.44rem;
+}
+details p + p {
+  margin-top: -1rem;
+}
+details a {
+  display: inline-block;
+}
+.review {
+  grid-area: review;
+  background: var(--surface);
+  padding: 1.72rem 1.92rem;
+  border-radius: 0.8rem;
+}
+.review h3 {
+  font:
+    700 1.2rem "DM Sans",
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+.review p {
+  margin: 0.5rem 0 1rem;
+  font-size: 1rem;
+}
+#about .section-title {
+  align-self: center;
+}
+.story p + p {
+  margin-top: 1rem;
+}
+.story .byline {
+  margin-top: 1.6rem;
+  font-size: 0.93rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.4rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.byline span {
+  display: inline-block;
+  margin-left: 0.4em;
+}
 
-/* Main */
-
-	#main {
-		@include vendor('flex-grow', '1');
-		@include vendor('flex-shrink', '1');
-		@include vendor('display', 'flex');
-		@include vendor('align-items', 'center');
-		@include vendor('justify-content', 'center');
-		@include vendor('flex-direction', 'column');
-		position: relative;
-		max-width: 100%;
-		z-index: 3;
-
-		article {
-			@include vendor('transform', 'translateY(0.25rem)');
-			@include vendor('transition', (
-				'opacity #{_duration(article)} ease-in-out',
-				'transform #{_duration(article)} ease-in-out'
-			));
-			@include padding(2.5rem, 2.5rem, (2rem, 0, 1rem, 0));
-			position: relative;
-			width: 40rem;
-			max-width: 100%;
-			background-color: transparentize(_palette(bg), 0.15);
-			border-radius: _size(border-radius);
-			opacity: 0;
-
-			&.active {
-				@include vendor('transform', 'translateY(0)');
-				opacity: 1;
-			}
-
-			.close {
-				display: block;
-				position: absolute;
-				top: 0;
-				right: 0;
-				width: 4rem;
-				height: 4rem;
-				cursor: pointer;
-				text-indent: 4rem;
-				overflow: hidden;
-				white-space: nowrap;
-
-				&:before {
-					@include vendor('transition', 'background-color #{_duration(transition)} ease-in-out');
-					content: '';
-					display: block;
-					position: absolute;
-					top: 0.75rem;
-					left: 0.75rem;
-					width: 2.5rem;
-					height: 2.5rem;
-					border-radius: 100%;
-					background-position: center;
-					background-image: svg-url('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20px" height="20px" viewBox="0 0 20 20" zoomAndPan="disable"><style>line { stroke: #{_palette(border)}; stroke-width: 1; }</style><line x1="2" y1="2" x2="18" y2="18" /><line x1="18" y1="2" x2="2" y2="18" /></svg>');
-					background-size: 20px 20px;
-					background-repeat: no-repeat;
-				}
-
-				&:hover {
-					&:before {
-						background-color: _palette(border-bg);
-					}
-				}
-
-				&:active {
-					&:before {
-						background-color: _palette(border-bg-alt);
-					}
-				}
-			}
-		}
-
-		@include breakpoint(small) {
-			article {
-				@include padding(2rem, 2rem, (1.5rem, 0, 0.5rem, 0));
-
-				.close {
-					&:before {
-						top: 0.875rem;
-						left: 0.875rem;
-						width: 2.25rem;
-						height: 2.25rem;
-						background-size: 14px 14px;
-					}
-				}
-			}
-		}
-
-		@include breakpoint(xsmall) {
-			article {
-				@include padding(2rem, 1.5rem, (1rem, 0, 0.5rem, 0));
-			}
-		}
-	}
+[data-section] p {
+  max-width: 42em;
+  margin: 0.8rem 0;
+}
+.booking {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
+  grid-template-areas: "heading card" "steps card";
+  row-gap: 0;
+}
+.booking .section-title {
+  grid-area: heading;
+  align-self: end;
+}
+.consult {
+  grid-area: card;
+  align-self: center;
+}
+.steps {
+  grid-area: steps;
+}
+.steps {
+  counter-reset: item;
+  list-style: none;
+  margin-top: 2.35rem;
+}
+.steps li {
+  position: relative;
+  padding-left: 3.5rem;
+  counter-increment: item;
+}
+.steps li + li {
+  margin-top: 1.55rem;
+}
+.steps li::before {
+  content: counter(item);
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+}
+.steps p {
+  font-size: 1rem;
+  margin-top: 0.27rem;
+}
+.consult {
+  background: var(--surface);
+  border-radius: 1rem;
+  padding: clamp(1.5rem, 3vw, 3rem);
+}
+.consult .facts {
+  font-size: 1rem;
+  margin: 0.8rem 0 1.65rem;
+  color: var(--ink);
+}
+.consult h4 {
+  padding-top: 1.45rem;
+  border-top: 1px solid var(--line);
+  margin-bottom: 0.35rem;
+}
+.consult .button {
+  margin: 1.7rem 0 0;
+  width: 100%;
+}
+.questions {
+  margin-top: 1.5rem;
+  font-size: 0.94rem;
+}
+.questions a {
+  margin-top: 0.15em;
+  overflow-wrap: anywhere;
+}

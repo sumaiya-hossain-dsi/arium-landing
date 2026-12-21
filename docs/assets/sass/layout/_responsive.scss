@@ -1,0 +1,263 @@
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  .button,
+  summary::after {
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+}
+@media (max-width: 65rem) {
+  :root {
+    --gutter: 4vw;
+  }
+  .hero {
+    gap: 4vw;
+  }
+  .lead {
+    font-size: 1.05rem;
+  }
+  .layout {
+    column-gap: 6vw;
+  }
+  .consult .facts {
+    font-size: 0.91rem;
+  }
+  .personal {
+    font-size: 1.06rem;
+  }
+}
+@media (max-width: 54rem) {
+  :root {
+    --gutter: 6vw;
+    --space: 3.25rem;
+  }
+  .wrap {
+    max-width: 42rem;
+  }
+  .hero,
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+  .hero {
+    padding-block: 2.7rem 3.2rem;
+  }
+  h1 {
+    font-size: clamp(2.1rem, 7.95vw, 3.65rem);
+  }
+  .founder {
+    --pad: clamp(1.45rem, 6vw, 2.2rem);
+    padding: var(--pad) var(--pad) 0;
+  }
+  .founder h2 {
+    font-size: clamp(1.6rem, 5vw, 2rem);
+  }
+  .founder .personal {
+    font-size: 1.15rem;
+    margin: 1rem 0;
+    padding-top: 1rem;
+  }
+  .skyline {
+    margin-top: -2rem;
+  }
+  .services {
+    grid-template-areas: "title" "goals" "review";
+    grid-template-rows: auto;
+  }
+  .section-title h2 + p {
+    max-width: none;
+    margin-top: 0.75rem;
+  }
+  .section-title h2 {
+    margin-top: 0.6rem;
+  }
+
+  .booking {
+    grid-template-areas: "heading" "card" "steps";
+  }
+  #contact {
+    padding-top: 2rem;
+  }
+  .steps {
+    margin-top: 0;
+  }
+  .mast {
+    gap: 1.75rem;
+  }
+  nav {
+    gap: 1.4rem;
+  }
+  .consult {
+    padding: 1.8rem;
+  }
+}
+@media (max-width: 42rem) {
+  .mast {
+    gap: 1.25rem;
+  }
+  .brand img {
+    width: 7.35rem;
+  }
+  nav {
+    gap: clamp(0.75rem, 3vw, 1.25rem);
+  }
+  nav a {
+    font-size: 0.965rem;
+    padding: 0.55rem 0;
+  }
+  .hero {
+    padding-top: 2rem;
+  }
+  .label {
+    font-size: 0.68rem;
+    letter-spacing: 0.105em;
+  }
+  .location {
+    gap: 0.55rem;
+  }
+  .location span {
+    width: 1.2rem;
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(1.7rem, 8.12vw, 3.38rem);
+    margin: 1.12rem 0;
+  }
+  .lead {
+    font-size: 1.02rem;
+  }
+  .actions {
+    margin-top: 1.55rem;
+    gap: 1.1rem;
+    justify-content: space-between;
+  }
+  .actions .button {
+    padding-inline: 1rem;
+    gap: 0.5rem;
+  }
+  .actions .link {
+    font-size: 0.94rem;
+    gap: 0.25rem;
+  }
+  .skyline {
+    margin-top: -0.5rem;
+  }
+  .review,
+  .consult {
+    padding: 1.4rem;
+  }
+  .steps li {
+    padding-left: 3rem;
+  }
+  .byline span {
+    display: block;
+    margin: 0.3em 0 0;
+  }
+  .facts,
+  .consult .facts {
+    font-size: 0.87rem;
+    gap: 0.65em;
+  }
+  .facts li {
+    gap: 0.65em;
+  }
+  summary {
+    padding-block: 1.15rem;
+  }
+  details ul,
+  details p {
+    padding-right: 0;
+  }
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 28rem) {
+  :root {
+    --header: 7.2rem;
+  }
+  .mast {
+    display: grid;
+    grid-template-rows: 4.3rem 2.8rem;
+    gap: 0;
+  }
+  .brand {
+    justify-self: center;
+  }
+  nav {
+    margin: 0;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+  .intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .actions {
+    display: contents;
+  }
+  .actions .button {
+    margin-top: 1.5rem;
+    width: 100%;
+  }
+  .actions .link {
+    order: 1;
+    margin-top: 0.8rem;
+    min-height: 44px;
+    align-self: center;
+  }
+  .facts {
+    align-self: center;
+    margin-top: 1rem;
+  }
+  .hero {
+    gap: 1.3rem;
+  }
+  .location {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+  }
+  .location span {
+    width: 1rem;
+  }
+  .skyline {
+    margin-top: 0.3rem;
+  }
+}
+@media (max-width: 22rem) {
+  .location {
+    letter-spacing: 0.04em;
+  }
+  .location svg {
+    display: none;
+  }
+  .location span {
+    width: 0.7rem;
+  }
+  .consult .facts {
+    font-size: 0.8rem;
+    gap: 0.5em;
+  }
+  .consult .facts li {
+    gap: 0.5em;
+  }
+  .questions a {
+    font-size: 0.9rem;
+  }
+}
+@media (max-height: 30rem) {
+  .header {
+    position: static;
+  }
+  html {
+    scroll-padding-top: 1rem;
+  }
+}
